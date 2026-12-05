@@ -418,6 +418,8 @@ FORECAST TABLE
 11 2018-04-01                   29.548163
 
 ```
+<img width="269" height="74" alt="image" src="https://github.com/user-attachments/assets/867f893e-2827-4d62-a6ba-38310019ac6f" />
+
 
 
 ### RESULT:
